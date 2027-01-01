@@ -1,5 +1,5 @@
 {
-  "show_ramadan_corner": false,
+  "show_ramadan_corner": true,
   "auto_show_in_ramadan_month": true,
   "force_hide_ramadan": false,
   "ramadan_ticker_ar": "🌙 رمضان كريم • يمكنك تفعيل وضع رمضان واستكشاف الإمساكية والختمة الرمضانية والأدعية بالضغط هنا أو من أيقونة الفانوس بالأعلى ✨",
